@@ -154,10 +154,10 @@ Personas y organizaciones que hacen posible esta villa.
       <br/><sub>🥈Community</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/X">
-        <img src="https://github.com/X.png" width="80px" style="border-radius:50%;" alt="CX"/><br/>
-        <sub><b>X</b></sub><br/>
-        <sub>@X</sub>
+      <a href="https://github.com/!sOak">
+        <img src="https://github.com/X.png" width="80px" style="border-radius:50%;" alt="!sOak"/><br/>
+        <sub><b>!sOak</b></sub><br/>
+        <sub>@!sOak</sub>
       </a>
       <br/><sub>🥇GOLD</sub>
     </td>
