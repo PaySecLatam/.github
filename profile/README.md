@@ -125,7 +125,7 @@ Los repositorios listados se publicarán próximamente. Dale star al org para no
     </td>
     <td align="center">
       <a href="https://github.com/evivas06">
-        <img src="https://github.com/X.png" width="80px" style="border-radius:50%;" alt="!sOak"/><br/>
+        <img src="https://github.com/evivas06.png" width="80px" style="border-radius:50%;" alt="!sOak"/><br/>
         <sub><b>evivas06</b></sub><br/>
         <sub>@evivas06</sub>
       </a>
